@@ -2,8 +2,6 @@
 
 # NUIST RoboMaster · 元理战队
 
-**从重装、步兵起步，用三年搭起一支能打的战队。**
-
 南京信息工程大学（NUIST）机甲大师超级对抗赛学生战队
 
 [![Website](https://img.shields.io/badge/Website-nuist--robomaster.github.io-C81E25?style=flat-square)](https://nuist-robomaster.github.io)

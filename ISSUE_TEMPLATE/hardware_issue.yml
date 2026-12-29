@@ -1,0 +1,46 @@
+name: "硬件 / 结构 / 物料问题"
+description: "记录机械干涉、电路故障、超电调试问题或采购物料需求"
+title: "[Hardware] "
+labels: ["hardware"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: "问题类型"
+      options:
+        - 机械结构 / 加工干涉
+        - 电路 / 线束 / 裁判系统接口
+        - 电机 / 传感器 / 超级电容
+        - 物料清单 / 采购申请
+    validations:
+      required: true
+
+  - type: dropdown
+    id: robot
+    attributes:
+      label: "涉及兵种"
+      options:
+        - 重装 1 号
+        - 步兵 3-5 号
+        - 哨兵 7 号
+        - 雷达
+        - 空中 6 号
+        - 飞镖 8 号
+        - 通用备件
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "具体现象或物料明细"
+      description: "请写明具体部件、型号、数量、供货周期（若是采购需求）或故障现象与实拍图。"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rule_check
+    attributes:
+      label: "规范自查"
+      options:
+        - label: "已核对《RoboMaster 机器人制作规范手册》相关尺寸 / 功率 / 接口要求"

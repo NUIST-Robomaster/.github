@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: NUIST RoboMaster · 元理战队官网
+    url: https://nuist-robomaster.github.io
+    about: 访问南京信息工程大学元理 RoboMaster 战队官方网站
+  - name: 队内协作与贡献指南
+    url: https://github.com/NUIST-Robomaster/.github/blob/main/CONTRIBUTING.md
+    about: 开工四件事、分支命名与 PR 提交规范

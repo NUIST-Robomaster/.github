@@ -1,0 +1,39 @@
+name: "功能与方案提案"
+description: "提出新功能开发、开源方案适配、算法优化或文档建设建议"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: group
+    attributes:
+      label: "所属小组"
+      options:
+        - 软件组
+        - 运控组
+        - 结构组
+        - 测试组
+        - 运维组
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "背景与目标"
+      description: "为什么需要这个功能或方案？对照当前赛季规则或开源方案解决了什么痛点？"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "实现思路与参考开源"
+      description: "简述你的技术方案；如果参考了其他高校开源，请附上仓库/文档链接并说明其核心设计。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "验收标准"
+      description: "做到什么程度算完成？（例如：跑通开源 Demo / 上车联调通过 / 输出教程文档）"

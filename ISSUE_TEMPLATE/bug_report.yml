@@ -1,0 +1,61 @@
+name: "Bug 反馈"
+description: "反馈代码、电控固件、视觉算法或仿真环境中的异常问题"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: group
+    attributes:
+      label: "所属小组"
+      options:
+        - 软件组
+        - 运控组
+        - 结构组
+        - 测试组
+        - 运维组
+    validations:
+      required: true
+
+  - type: dropdown
+    id: robot
+    attributes:
+      label: "关联兵种 / 模块"
+      options:
+        - 重装 1 号
+        - 步兵 3-5 号
+        - 哨兵 7 号
+        - 雷达
+        - 空中 6 号
+        - 飞镖 8 号
+        - 超级电容
+        - 仿真平台
+        - 通用 / 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "问题描述"
+      description: "清晰描述发生了什么异常，以及你原本预期的行为。"
+      placeholder: "例如：云台 Yaw 轴在快速切换目标时出现高频抖动..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "复现步骤与环境"
+      description: "请列出复现步骤、分支/提交号、硬件或系统版本。"
+      placeholder: |
+        1. 分支 / Commit：
+        2. 硬件 / 环境：
+        3. 复现步骤：
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "日志 / 波形 / 截图"
+      description: "可粘贴串口日志、ROS 报错信息、VOFA 波形或截图。"

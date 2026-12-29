@@ -1,0 +1,42 @@
+# ROS 2 / colcon workspace artifacts
+build/
+install/
+log/
+.colcon/
+
+# CMake / C++
+cmake-build-*/
+*.o
+*.so
+*.a
+compile_commands.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Large weights, datasets & recordings (store in NAS / Releases / LFS)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.weights
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.avi
+*.mkv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

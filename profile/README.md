@@ -48,5 +48,7 @@
 无论你是机械、电控、算法、仿真测试还是运营管理方向的同学，只要对机器人工程有热情、愿意动手实践，都欢迎加入元理战队。
 
 - 官网：[nuist-robomaster.github.io](https://nuist-robomaster.github.io)
-- 队内协作与提交规范：请阅读 [CONTRIBUTING.md](https://github.com/NUIST-Robomaster/.github/blob/main/CONTRIBUTING.md)
+- 队内协作与规范：
+  - [贡献指南（CONTRIBUTING.md）](https://github.com/NUIST-Robomaster/.github/blob/main/CONTRIBUTING.md) · [安全与保密规范（SECURITY.md）](https://github.com/NUIST-Robomaster/.github/blob/main/SECURITY.md) · [行为准则（CODE_OF_CONDUCT.md）](https://github.com/NUIST-Robomaster/.github/blob/main/CODE_OF_CONDUCT.md)
+  - [可复用配置模板（.clang-format / .gitignore）](https://github.com/NUIST-Robomaster/.github/tree/main/templates)
 - 新建任意仓库时，GitHub 会自动继承本组织的Issue模板与PR模板，便于全队统一跟踪问题与协作。

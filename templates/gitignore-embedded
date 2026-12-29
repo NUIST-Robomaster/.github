@@ -1,0 +1,44 @@
+# Build directories
+build/
+cmake-build-*/
+Debug/
+Release/
+out/
+
+# Keil MDK / ARMCC
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.crf
+*.d
+*.o
+*.axf
+*.build_log.htm
+*.dep
+*.iex
+*.lnp
+*.lst
+*.map
+*.htm
+Objects/
+Listings/
+RTE/
+
+# STM32CubeIDE / Eclipse
+.metadata/
+.settings/
+*.launch
+
+# Binary outputs (use GitHub Releases for firmware archives)
+*.bin
+*.hex
+*.elf
+*.s19
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -34,3 +34,9 @@
 - 发现代码或实车问题：使用 **Bug 反馈** 或 **硬件 / 结构 / 物料问题** 模板提交 Issue。
 - 提出新功能或开源方案适配：使用 **功能与方案提案** 模板提交 Issue。
 - 提交代码变更：发起 Pull Request 并按模板填写验证方式，邀请对应小组组长 Review 后合并。
+
+## 相关规范与配置模板
+
+- [安全与信息保密规范](https://github.com/NUIST-Robomaster/.github/blob/main/SECURITY.md)（严禁提交项与误提交处理）
+- [团队协作与行为准则](https://github.com/NUIST-Robomaster/.github/blob/main/CODE_OF_CONDUCT.md)
+- [可复用配置模板](https://github.com/NUIST-Robomaster/.github/tree/main/templates)（`.clang-format`、嵌入式与 ROS 2 `.gitignore`）
